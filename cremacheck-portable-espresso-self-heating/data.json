@@ -1,0 +1,75 @@
+{
+  "title": "Which Portable Espresso Makers Heat Cold Water on Their Own Battery, With No Kettle?",
+  "source_page": "https://cremacheck.com/comparisons/which-portable-espresso-makers-heat-cold-water-on-their-own-battery-with-no-kettle/",
+  "captured": "2026-12-15",
+  "license": "CC BY 4.0",
+  "publisher_note": "Published by the team behind cremacheck.com",
+  "columns": [
+    "Rank",
+    "Maker",
+    "Cups per charge, room-temp or cold water",
+    "With hot water",
+    "Heat time (maker’s condition)"
+  ],
+  "rows": [
+    {
+      "Rank": "1",
+      "Maker": "OutIn Nano 2",
+      "Cups per charge, room-temp or cold water": "Up to 9 (50 ml, 25°C)",
+      "With hot water": "Over 600",
+      "Heat time (maker’s condition)": "159 s, room-temperature water"
+    },
+    {
+      "Rank": "2",
+      "Maker": "Fanttik Cafein 11",
+      "Cups per charge, room-temp or cold water": "About 8 (50 ml, 25°C per its listing)",
+      "With hot water": "Up to 500",
+      "Heat time (maker’s condition)": "135 s, room-temperature water to 198°F"
+    },
+    {
+      "Rank": "3",
+      "Maker": "OutIn Mino",
+      "Cups per charge, room-temp or cold water": "Up to 6 (50 ml, 25°C)",
+      "With hot water": "500+",
+      "Heat time (maker’s condition)": "149 s, 25°C water"
+    },
+    {
+      "Rank": "4",
+      "Maker": "Wacaco Pixapresso",
+      "Cups per charge, room-temp or cold water": "5 espressos (cold water)",
+      "With hot water": "Over 200",
+      "Heat time (maker’s condition)": "About 3 min for 55 ml"
+    },
+    {
+      "Rank": "5",
+      "Maker": "OutIn Nano",
+      "Cups per charge, room-temp or cold water": "Up to 5 (25°C)",
+      "With hot water": "200+",
+      "Heat time (maker’s condition)": "200 s"
+    },
+    {
+      "Rank": "Not ranked",
+      "Maker": "Electactic portable",
+      "Cups per charge, room-temp or cold water": "Listing gives both 4-6 and more than 6",
+      "With hot water": "200",
+      "Heat time (maker’s condition)": "180 s in one line, 160 s in another"
+    },
+    {
+      "Rank": "Needs a kettle",
+      "Maker": "Wacaco Minipresso GR",
+      "Cups per charge, room-temp or cold water": "Does not heat water",
+      "With hot water": "Fill with hot water",
+      "Heat time (maker’s condition)": "Does not heat"
+    }
+  ],
+  "sources_listed_on_page": [
+    "https://outin.com/products/nano-2-portable-espresso-machine",
+    "https://fanttik.com/products/fanttik-cafein-11-portable-coffee-machine",
+    "https://outin.com/products/mino-portable-electric-espresso-machine",
+    "https://www.wacaco.com/products/pixapresso",
+    "https://outin.com/products/nano-portable-espresso-machine-space-grey",
+    "https://www.wacaco.com/products/minipresso-gr",
+    "https://www.wacaco.com/products/picopresso",
+    "https://www.tsa.gov/travel/security-screening/whatcanibring/items/lithium-batteries-100-watt-hours-or-less-device"
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "title": "Which Portable Power Stations Use LiFePO4 Cells Instead of NMC in 2026?",
+  "source_page": "https://startupwatts.com/comparisons/which-portable-power-stations-use-lifepo4-cells-instead-of-nmc/",
+  "captured": "2026-12-15",
+  "license": "CC BY 4.0",
+  "publisher_note": "Published by the team behind startupwatts.com",
+  "columns": [
+    "Rank",
+    "Model",
+    "Chemistry, maker’s words",
+    "Capacity",
+    "Cycle rating, maker’s words",
+    "Charging range"
+  ],
+  "rows": [
+    {
+      "Rank": "1",
+      "Model": "EcoFlow RIVER 2 Pro",
+      "Chemistry, maker’s words": "LFP battery",
+      "Capacity": "768Wh",
+      "Cycle rating, maker’s words": "80%+ capacity after 3000 cycles",
+      "Charging range": "32°F to 113°F"
+    },
+    {
+      "Rank": "2",
+      "Model": "Goal Zero Yeti 700",
+      "Chemistry, maker’s words": "LiFePO4 (Lithium Iron Phosphate)",
+      "Capacity": "677.376 Wh",
+      "Cycle rating, maker’s words": "4000, to 80% original capacity at 0.5C discharge",
+      "Charging range": "32° to 104°F"
+    },
+    {
+      "Rank": "3",
+      "Model": "Jackery Explorer 300 (JE-300E)",
+      "Chemistry, maker’s words": "LiFePO₄",
+      "Capacity": "291.84 Wh",
+      "Cycle rating, maker’s words": "4000 cycles to 70%+ capacity",
+      "Charging range": "32°F to 113°F"
+    },
+    {
+      "Rank": "Not ranked: stock",
+      "Model": "BLUETTI AC180",
+      "Chemistry, maker’s words": "LiFePO4 (manual)",
+      "Capacity": "1152Wh",
+      "Cycle rating, maker’s words": "“3,500+ Cycles to 80% Original Capacity” (product page spec table)",
+      "Charging range": "32°F~104°F (spec table)"
+    },
+    {
+      "Rank": "Not ranked: stock",
+      "Model": "DJI Power 1000 V2",
+      "Chemistry, maker’s words": "LFP (lithium ferrophosphate)",
+      "Capacity": "1024 Wh",
+      "Cycle rating, maker’s words": "over 80% capacity after 4000 cycles",
+      "Charging range": "32° to 113° F"
+    },
+    {
+      "Rank": "Not ranked",
+      "Model": "Goal Zero Yeti 500X",
+      "Chemistry, maker’s words": "Lithium nickel-cobalt manganate (safety data sheet)",
+      "Capacity": "Not compared",
+      "Cycle rating, maker’s words": "Not compared",
+      "Charging range": "Not compared"
+    },
+    {
+      "Rank": "Not ranked",
+      "Model": "Jackery Explorer 1000 (original model)",
+      "Chemistry, maker’s words": "Lithium-ion",
+      "Capacity": "1002Wh",
+      "Cycle rating, maker’s words": "800 cycles to 80%+ capacity",
+      "Charging range": "Not compared"
+    },
+    {
+      "Rank": "Not ranked",
+      "Model": "Jackery Explorer 240 (original model)",
+      "Chemistry, maker’s words": "Lithium-ion",
+      "Capacity": "Not compared",
+      "Cycle rating, maker’s words": "800 cycles to 80%+ capacity",
+      "Charging range": "Not compared"
+    }
+  ],
+  "sources_listed_on_page": [
+    "https://cdn.shopify.com/s/files/1/0536/3390/8911/files/AC180_User_Manual_6812221c-ec19-42ce-8aba-ef1f72152d98.pdf?v=1698379444",
+    "https://www.bluettipower.com/products/ac180",
+    "https://www.dji.com/uk/power-1000-v2/specs?set_region=GB",
+    "https://manuals.ecoflow.com/us/product/river-2-pro-portable-power-station?lang=en_US",
+    "https://us.ecoflow.com/products/river-2-pro-portable-power-station",
+    "https://cdn.shopify.com/s/files/1/0520/1156/5225/files/93035_93040_93045_2023_Yeti300500700_120V_UserGuide_REV_E_WEB.pdf",
+    "https://r.jackery.net/productGuide/Jackery%20Explorer%20300%20User%20Manual.pdf",
+    "https://www.jackery.com/products/explorer-300-portable-power-station",
+    "https://cdn.shopify.com/s/files/1/0520/1156/5225/files/Yeti_500X_MSDS_27.pdf",
+    "https://r.jackery.net/productGuide/Jackery%20Explorer%201000%20User%20Manual.pdf",
+    "https://r.jackery.net/productGuide/Jackery%20Explorer%20240%20User%20Manual.pdf"
+  ]
+}

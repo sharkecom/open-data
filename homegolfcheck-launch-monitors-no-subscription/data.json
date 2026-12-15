@@ -1,0 +1,106 @@
+{
+  "title": "Which Golf Launch Monitors Work Without a Subscription?",
+  "source_page": "https://homegolfcheck.com/comparisons/which-golf-launch-monitors-work-without-a-subscription/",
+  "captured": "2026-12-15",
+  "license": "CC BY 4.0",
+  "publisher_note": "Published by the team behind homegolfcheck.com",
+  "columns": [
+    "Model",
+    "No-subscription wording",
+    "Numbers on its own screen?",
+    "Paid or extra, per the maker"
+  ],
+  "rows": [
+    {
+      "Model": "Blue Tees Rainmaker",
+      "No-subscription wording": "“No phone, Wi-Fi, or subscription is needed for standalone practice.”",
+      "Numbers on its own screen?": "Yes: 12 metrics (product page); 9 (Amazon listing)",
+      "Paid or extra, per the maker": "Simulation software subscription; “optional premium subscription”"
+    },
+    {
+      "Model": "Voice Caddie SC4 PRO",
+      "No-subscription wording": "App “completely free to use”",
+      "Numbers on its own screen?": "Yes, outdoors: “standalone unit (no smartphone required)”",
+      "Paid or extra, per the maker": "Home Golf: “An active subscription is required.”; E6 “(optional subscription)”"
+    },
+    {
+      "Model": "Shot Scope LM1",
+      "No-subscription wording": "“No Subscription Fees”",
+      "Numbers on its own screen?": "Yes: 3.5-inch color display, 5 metrics",
+      "Paid or extra, per the maker": "App “is FREE to all Shot Scope users”"
+    },
+    {
+      "Model": "PRGR HS 130-A",
+      "No-subscription wording": "US seller: “No subscriptions.” Amazon: “no app, calibration, or subscription”",
+      "Numbers on its own screen?": "Yes: “its built-in screen”, 5 metrics",
+      "Paid or extra, per the maker": "Seller: “the PRGR does not connect or sync with the app.”"
+    },
+    {
+      "Model": "Garmin Approach R10",
+      "No-subscription wording": "Driving Range: “A Garmin Golf app membership is not required for this feature.”",
+      "Numbers on its own screen?": "No: “requires a paired compatible smartphone”",
+      "Paid or extra, per the maker": "Home Tee Hero: “Requires an active Garmin Golf membership”"
+    },
+    {
+      "Model": "FlightScope Mevo Gen2",
+      "No-subscription wording": "“completely free with no subscription required” (core data)",
+      "Numbers on its own screen?": "Mevo Gen2 page lists “FS Golf App Requirements”; Amazon table: “Display Type touch screen”",
+      "Paid or extra, per the maker": "Pro Package, “a one-time purchase”"
+    },
+    {
+      "Model": "Voice Caddie SC300i",
+      "No-subscription wording": "Not in Voice Caddie’s own SC300i copy or its FAQ, as we read them; “Operates without the app if preferred.”",
+      "Numbers on its own screen?": "Yes: LCD “with voice output”",
+      "Paid or extra, per the maker": "No plan named on the SC300i pages we read; “Spin Rate (in app)”"
+    },
+    {
+      "Model": "Rapsodo MLM2PRO",
+      "No-subscription wording": "“Practice is free.”",
+      "Numbers on its own screen?": "Not compared here",
+      "Paid or extra, per the maker": "“Spin metrics also need a membership.”"
+    },
+    {
+      "Model": "SkyTrak ST MAX",
+      "No-subscription wording": "“1 Year FREE SKYTRAK Membership” with purchase",
+      "Numbers on its own screen?": "No: “Display Type No Display” (SkyTrak spec table)",
+      "Paid or extra, per the maker": "“Some features require an annual subscription.”"
+    },
+    {
+      "Model": "Bushnell Launch Pro",
+      "No-subscription wording": "No-membership tier: “Ball data on every device”",
+      "Numbers on its own screen?": "Not compared here",
+      "Paid or extra, per the maker": "“*CLUB DATA REQUIRES A SOFTWARE SUBSCRIPTION”"
+    },
+    {
+      "Model": "Uneekor EYE MINI CORE",
+      "No-subscription wording": "“Every Uneekor product includes a free membership”",
+      "Numbers on its own screen?": "Not compared here; “PC Required Yes”",
+      "Paid or extra, per the maker": "Club data needs “additional licensing purchase”; third-party play needs the Pro tier"
+    }
+  ],
+  "sources_listed_on_page": [
+    "https://blueteesgolf.com/products/rainmaker",
+    "https://cdn.shopify.com/s/files/1/0057/8958/1381/files/Rainmaker_Product_Manual_3_rfs.pdf?v=1790748665",
+    "https://blueteesgolf.com/pages/game-subscription-terms",
+    "https://voicecaddie.com/products/sc4-pro",
+    "https://voicecaddie.com/products/vse-home-subscription",
+    "https://voicecaddie.com/pages/faq",
+    "https://cdn.shopify.com/s/files/1/0636/1887/5586/files/2504_SC4_PRO_manual_ENG._100x145mm.pdf?v=1744735426",
+    "https://voicecaddie.com/products/swing-caddie-sc300i",
+    "https://shotscope.com/us/shop/products/golf-launch-monitors/lm1-launch-monitor/",
+    "https://shotscope.com/blog/inside-the-ropes/press-and-announcements/shot-scopes-lm1-launch-monitor-officially-launches/",
+    "https://superspeedgolf.com/products/prgr-black-pocket-launch-monitor",
+    "https://www.garmin.com/en-US/p/695391",
+    "https://www.garmin.com/en-US/p/850633/",
+    "https://support.garmin.com/en-US/?faq=Hrr72xKsek5IwR7d49HTV5",
+    "https://flightscope.com/products/mevo-gen2",
+    "https://flightscope.com/products/pro-package",
+    "https://rapsodo.com/pages/frequently-asked-golf-questions-faq",
+    "https://rapsodo.com/pages/rapsodo-golf-memberships",
+    "https://www.skytrakgolf.com/products/launch-monitor",
+    "https://resources.skytrakgolf.com/hubfs/ST%20MAX%20USER%20GUIDE.pdf?hsLang=en",
+    "https://www.bushnellgolf.com/products/launch-pro",
+    "https://uneekor.com/en-us/products/eye-mini-core-standalone",
+    "https://uneekor.com/en-us/help-center/general-product-information/what-are-the-technical-specifications-for-uneekor-eye-mini-core"
+  ]
+}

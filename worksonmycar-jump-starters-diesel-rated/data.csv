@@ -1,0 +1,9 @@
+Model,Diesel rating (maker),Gas rating (maker),"Amps, with the maker’s label",Operating temperature
+Clore JNC345,Up to 10L,Up to 10L,“550 Start Assist Amps” (Clore page text); 3000A in Clore’s page title and the Amazon title,-22˚F to 130˚F (manual)
+GOOLOO GP4000,Up to 10.0L,Page: “gas and diesel up to 10.0L” and “All Gas Engines”; manual: “all gasoline engines”,"4000A peak, 800A starting current (GOOLOO page specs and manual)",-4°F to 140°F (page and manual)
+GOOLOO GT4000S,"Up to 8.0L or up to 10.0L: page headline and manual say up to 10.0L, the Amazon title 10L; the page description says up to 8.0L","Up to 12.0L (headline, manual); up to 10.0L (page description)",“4000A Peak” (Amazon title),-4ºF to 140ºF (manual FAQ); the manual’s error table says to restore the unit to 32°F-113°F after a temperature error
+NOCO GBX155,Up to 8.0L,Up to 10.0L,"4250A, listed as peak current (data sheet)",-20º C to 50º C (guide)
+NOCO GB150,Up to 7.0L,Up to 9.0L,"3000A, listed as peak current (data sheet)",-20º C to 50º C (guide)
+NOCO GBX75,Up to 6.5L,Up to 8.5L,"2500A, listed as peak current (data sheet)",-20°C to +50°C (guide)
+NOCO GB70,Up to 6.0L,Up to 8.0L,"2000A, listed as “Peak Current Rating” (guide)",-20°C to +50°C (guide)
+Clore JNC325,Up to 6L,Up to 8L,“450 Start Assist Amps” (Clore page text); 2000A in Clore’s page title and the Amazon title,-10˚F to 140˚F (manual)

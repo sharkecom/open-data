@@ -1,0 +1,91 @@
+{
+  "title": "Which Jump Starters Are Rated to Start a Diesel Truck Engine in 2026?",
+  "source_page": "https://worksonmycar.com/comparisons/which-jump-starters-are-rated-for-a-diesel-truck-engine/",
+  "captured": "2026-12-15",
+  "license": "CC BY 4.0",
+  "publisher_note": "Published by the team behind worksonmycar.com",
+  "columns": [
+    "Model",
+    "Diesel rating (maker)",
+    "Gas rating (maker)",
+    "Amps, with the maker’s label",
+    "Operating temperature"
+  ],
+  "rows": [
+    {
+      "Model": "Clore JNC345",
+      "Diesel rating (maker)": "Up to 10L",
+      "Gas rating (maker)": "Up to 10L",
+      "Amps, with the maker’s label": "“550 Start Assist Amps” (Clore page text); 3000A in Clore’s page title and the Amazon title",
+      "Operating temperature": "-22˚F to 130˚F (manual)"
+    },
+    {
+      "Model": "GOOLOO GP4000",
+      "Diesel rating (maker)": "Up to 10.0L",
+      "Gas rating (maker)": "Page: “gas and diesel up to 10.0L” and “All Gas Engines”; manual: “all gasoline engines”",
+      "Amps, with the maker’s label": "4000A peak, 800A starting current (GOOLOO page specs and manual)",
+      "Operating temperature": "-4°F to 140°F (page and manual)"
+    },
+    {
+      "Model": "GOOLOO GT4000S",
+      "Diesel rating (maker)": "Up to 8.0L or up to 10.0L: page headline and manual say up to 10.0L, the Amazon title 10L; the page description says up to 8.0L",
+      "Gas rating (maker)": "Up to 12.0L (headline, manual); up to 10.0L (page description)",
+      "Amps, with the maker’s label": "“4000A Peak” (Amazon title)",
+      "Operating temperature": "-4ºF to 140ºF (manual FAQ); the manual’s error table says to restore the unit to 32°F-113°F after a temperature error"
+    },
+    {
+      "Model": "NOCO GBX155",
+      "Diesel rating (maker)": "Up to 8.0L",
+      "Gas rating (maker)": "Up to 10.0L",
+      "Amps, with the maker’s label": "4250A, listed as peak current (data sheet)",
+      "Operating temperature": "-20º C to 50º C (guide)"
+    },
+    {
+      "Model": "NOCO GB150",
+      "Diesel rating (maker)": "Up to 7.0L",
+      "Gas rating (maker)": "Up to 9.0L",
+      "Amps, with the maker’s label": "3000A, listed as peak current (data sheet)",
+      "Operating temperature": "-20º C to 50º C (guide)"
+    },
+    {
+      "Model": "NOCO GBX75",
+      "Diesel rating (maker)": "Up to 6.5L",
+      "Gas rating (maker)": "Up to 8.5L",
+      "Amps, with the maker’s label": "2500A, listed as peak current (data sheet)",
+      "Operating temperature": "-20°C to +50°C (guide)"
+    },
+    {
+      "Model": "NOCO GB70",
+      "Diesel rating (maker)": "Up to 6.0L",
+      "Gas rating (maker)": "Up to 8.0L",
+      "Amps, with the maker’s label": "2000A, listed as “Peak Current Rating” (guide)",
+      "Operating temperature": "-20°C to +50°C (guide)"
+    },
+    {
+      "Model": "Clore JNC325",
+      "Diesel rating (maker)": "Up to 6L",
+      "Gas rating (maker)": "Up to 8L",
+      "Amps, with the maker’s label": "“450 Start Assist Amps” (Clore page text); 2000A in Clore’s page title and the Amazon title",
+      "Operating temperature": "-10˚F to 140˚F (manual)"
+    }
+  ],
+  "sources_listed_on_page": [
+    "https://www.cloreautomotive.com/product/jnc345",
+    "https://cloreautomotive.com/wp-content/uploads/2020/08/842-347-500-A.pdf",
+    "https://www.gooloo.com/products/gt4000s",
+    "https://us.gooloo.com/cdn/shop/files/GT4000S.pdf?v=16860425401376476170",
+    "https://www.gooloo.com/products/gp4000",
+    "https://us.gooloo.com/cdn/shop/files/GP4000.pdf?v=6322446785434079040",
+    "https://no.co/media/wysiwyg/downloads/brochures/Boost_X/GBX155_Data_Sheet_02.21.2024.pdf",
+    "https://no.co/media/wysiwyg/downloads/User_Guides/Boost_X/GBX155_User_Guide_06.26.2024.pdf",
+    "https://no.co/gb150",
+    "https://no.co/media/wysiwyg/downloads/brochures/Boost/GB150_Data_Sheet_12.05.2024.pdf",
+    "https://no.co/media/wysiwyg/downloads/User_Guides/Boost/GB150-User_Guide_03.07.2025A.pdf",
+    "https://no.co/media/wysiwyg/downloads/brochures/Boost_X/GBX75_Data_Sheet_02.21.2024.pdf",
+    "https://no.co/gb70",
+    "https://www.cloreautomotive.com/product/jnc325",
+    "https://no.co/media/wysiwyg/downloads/User_Guides/Boost_X/GBX75_User_Guide_06.26.2024.pdf",
+    "https://no.co/media/wysiwyg/downloads/User_Guides/Boost/GB70-User_Guide_03.07.2025A.pdf",
+    "https://cloreautomotive.com/wp-content/uploads/2022/01/JNC325-450-Start-Assist-Amp-12-Volt-Lithium-Jump-Starter-2.pdf"
+  ]
+}
