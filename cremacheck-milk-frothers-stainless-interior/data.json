@@ -1,9 +1,19 @@
 {
   "title": "Which Electric Milk Frothers Have a Stainless Steel Interior With No Nonstick Coating?",
   "source_page": "https://cremacheck.com/comparisons/which-electric-milk-frothers-have-a-stainless-steel-interior-with-no-nonstick-coating/",
-  "captured": "2026-12-15",
+  "captured": "2026-12-23",
   "license": "CC BY 4.0",
   "publisher_note": "Published by the team behind cremacheck.com",
+  "sources_listed_on_page": [
+    "https://www.thesecura.com/product/secura-electric-milk-frother-automatic-milk-steamer-warm-or-cold-foam-maker-for-coffee-cappuccino-latte-stainless-steel-milk-warmer-with-strix-temperature-controls/",
+    "https://instantpot.com/products/instant-magicfroth-9-in-1",
+    "https://www.smeg.com/us/products/MFF02PGUS",
+    "https://www.smeg.com/us/products/MFF11CRUS",
+    "https://iamzchef.com/products/amzchef-8-in-1-multifunctional-automatic-milk-frother-steamer",
+    "https://www.breville.com/en-us/product/bmf600",
+    "https://www.fda.gov/food/process-contaminants-food/authorized-uses-pfas-food-contact-applications"
+  ],
+  "first_captured": "2026-12-15",
   "columns": [
     "Rank",
     "Frother",
@@ -43,7 +53,7 @@
     },
     {
       "Rank": "Not ranked",
-      "Frother": "Secura 8.4oz (B00JEPP64C)",
+      "Frother": "Secura 8.4oz",
       "Jug, per maker": "Stainless body",
       "Coating, in the maker’s words": "“a non-stick interior coating”",
       "Heating": "Not named",
@@ -88,7 +98,7 @@
     },
     {
       "Rank": "Not ranked",
-      "Frother": "SIMPLETASTE 4-in-1, 706NA-0021 (B0FC6N8TJB)",
+      "Frother": "SIMPLETASTE 4-in-1, 706NA-0021",
       "Jug, per maker": "Not named in the manual",
       "Coating, in the maker’s words": "Not said either way in the manual",
       "Heating": "Heating Plate (manual)",
@@ -122,14 +132,5 @@
       "Capacity (heat / froth)": "600 ml / 300 ml",
       "Lid and whisk material": "Not named"
     }
-  ],
-  "sources_listed_on_page": [
-    "https://www.thesecura.com/product/secura-electric-milk-frother-automatic-milk-steamer-warm-or-cold-foam-maker-for-coffee-cappuccino-latte-stainless-steel-milk-warmer-with-strix-temperature-controls/",
-    "https://instantpot.com/products/instant-magicfroth-9-in-1",
-    "https://www.smeg.com/us/products/MFF02PGUS",
-    "https://www.smeg.com/us/products/MFF11CRUS",
-    "https://iamzchef.com/products/amzchef-8-in-1-multifunctional-automatic-milk-frother-steamer",
-    "https://www.breville.com/en-us/product/bmf600",
-    "https://www.fda.gov/food/process-contaminants-food/authorized-uses-pfas-food-contact-applications"
   ]
 }

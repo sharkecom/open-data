@@ -2,7 +2,7 @@
 
 Source page: https://projectorcheck.com/comparisons/which-projectors-use-a-laser-or-led-light-source-with-no-lamp-to-replace/
 
-Data as shown on https://projectorcheck.com/comparisons/which-projectors-use-a-laser-or-led-light-source-with-no-lamp-to-replace/ on 2026-12-15.
+Data as shown on https://projectorcheck.com/comparisons/which-projectors-use-a-laser-or-led-light-source-with-no-lamp-to-replace/ on 2026-12-23. First captured 2026-12-15; refreshed 2026-12-23 after the live table changed.
 
 Published by the team behind ProjectorCheck (projectorcheck.com). This is our own table, re-published as open data.
 
@@ -38,8 +38,9 @@ Pages cited in the sources section of the source page (maker pages, manuals, spe
 
 - [Which Portable Power Stations Use LiFePO4 Cells Instead of NMC in 2026?](../startupwatts-power-stations-lifepo4/)
 - [Which Jump Starters Are Rated to Start a Diesel Truck Engine in 2026?](../worksonmycar-jump-starters-diesel-rated/)
-- [Which Golf Launch Monitors Work Without a Subscription?](../homegolfcheck-launch-monitors-no-subscription/)
 - [Which 10x42 Binoculars Have 18 mm or More Eye Relief for Eyeglass Wearers?](../farsightcheck-binoculars-10x42-eye-relief/)
+- [Which Binoculars Under $500 Have ED Glass, Not Just 'HD' in the Name, for Birding? (2026)](../farsightcheck-binoculars-ed-glass-under-500/)
+- [Best Laser Engraver for Engraving Glass: Which Lasers Can Mark Glassware](../firstprintcheck-laser-engravers-glass/)
 
 ## License
 

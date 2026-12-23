@@ -2,7 +2,7 @@
 
 Source page: https://cremacheck.com/comparisons/best-espresso-machine-under-300-for-pre-ground-coffee/
 
-Data as shown on https://cremacheck.com/comparisons/best-espresso-machine-under-300-for-pre-ground-coffee/ on 2026-12-15.
+Data as shown on https://cremacheck.com/comparisons/best-espresso-machine-under-300-for-pre-ground-coffee/ on 2026-12-23. First captured 2026-12-15; refreshed 2026-12-23 after the live table changed.
 
 Published by the team behind CremaCheck (cremacheck.com). This is our own table, re-published as open data.
 
@@ -47,11 +47,11 @@ Pages cited in the sources section of the source page (maker pages, manuals, spe
 
 ## Related tables in this set
 
-- [Which Drip Coffee Makers Have No Plastic in the Water Path?](../cremacheck-drip-coffee-no-plastic-water-path/)
-- [Which Electric Percolators Are Sold as Plastic-Free Where the Coffee Runs?](../cremacheck-percolators-no-plastic/)
 - [Which Electric Milk Frothers Have a Stainless Steel Interior With No Nonstick Coating?](../cremacheck-milk-frothers-stainless-interior/)
+- [Which Electric Percolators Are Sold as Plastic-Free Where the Coffee Runs?](../cremacheck-percolators-no-plastic/)
 - [Which Portable Espresso Makers Heat Cold Water on Their Own Battery, With No Kettle?](../cremacheck-portable-espresso-self-heating/)
-- [Which Electric Kettles Have No Plastic Touching the Water in 2026?](../countertopcheck-kettles-no-plastic-water/)
+- [Which Air Fryer Toaster Ovens Have a Stainless Steel Interior and No Nonstick Coating?](../countertopcheck-air-fryer-ovens-stainless-interior/)
+- [Which Air Fryers Without Nonstick Coating Are Dishwasher Safe?](../countertopcheck-air-fryers-no-nonstick-dishwasher-safe/)
 
 ## License
 

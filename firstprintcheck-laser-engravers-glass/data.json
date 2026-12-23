@@ -1,0 +1,60 @@
+{
+  "title": "Best Laser Engraver for Engraving Glass: Which Lasers Can Mark Glassware",
+  "source_page": "https://firstprintcheck.com/comparisons/best-laser-engraver-for-engraving-glass/",
+  "captured": "2026-12-23",
+  "license": "CC BY 4.0",
+  "publisher_note": "Published by the team behind firstprintcheck.com",
+  "added": "2026-12-23",
+  "columns": [
+    "Laser",
+    "Laser type (maker)",
+    "What the maker says about glass",
+    "Coating on glass, per the maker",
+    "Laser class (maker)",
+    "Work area",
+    "Rotary",
+    "Weight"
+  ],
+  "rows": [
+    {
+      "Laser": "OMTech K40+ 45W",
+      "Laser type (maker)": "45W CO2",
+      "What the maker says about glass": "Frosted etching on glassware",
+      "Coating on glass, per the maker": "No coating; OMTech suggests a damp paper towel or dish soap on soda-lime glass, and says diodes need a mask",
+      "Laser class (maker)": "",
+      "Work area": "200 x 300 mm",
+      "Rotary": "Sold as a package",
+      "Weight": "30 kg"
+    },
+    {
+      "Laser": "AlgoLaser Pixi 10W",
+      "Laser type (maker)": "10W diode",
+      "What the maker says about glass": "Glass with a colored backer or etching spray",
+      "Coating on glass, per the maker": "Yes: backer or spray",
+      "Laser class (maker)": "Class 1 (enclosed Pixi)",
+      "Work area": "100 x 100 mm",
+      "Rotary": "Roller kit in this listing",
+      "Weight": ""
+    },
+    {
+      "Laser": "ComMarker Omni X 6W",
+      "Laser type (maker)": "6W UV, 355 nm",
+      "What the maker says about glass": "Glass and crystal; 3D internal engraving",
+      "Coating on glass, per the maker": "No: ComMarker says UV engraves glass “without coating”",
+      "Laser class (maker)": "Class 1",
+      "Work area": "150 x 150 mm, 235 mm height",
+      "Rotary": "",
+      "Weight": "32 kg"
+    },
+    {
+      "Laser": "xTool F2 Ultra UV",
+      "Laser type (maker)": "5W UV, 355 nm",
+      "What the maker says about glass": "Surface and inner engraving; cuts glass up to 1 mm",
+      "Coating on glass, per the maker": "No: “No pre-treatment or cleaning needed”",
+      "Laser class (maker)": "Class 4",
+      "Work area": "200 x 200 mm surface, 70 x 70 mm inner",
+      "Rotary": "RA3, RA2 Pro, RA2",
+      "Weight": "22.5 kg"
+    }
+  ]
+}

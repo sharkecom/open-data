@@ -48,11 +48,11 @@ Pages cited in the sources section of the source page (maker pages, manuals, spe
 
 ## Related tables in this set
 
-- [Which Electric Percolators Are Sold as Plastic-Free Where the Coffee Runs?](../cremacheck-percolators-no-plastic/)
-- [Which Electric Milk Frothers Have a Stainless Steel Interior With No Nonstick Coating?](../cremacheck-milk-frothers-stainless-interior/)
 - [Best Espresso Machine Under $300 for Pre-Ground Coffee (No Grinder) in 2026](../cremacheck-espresso-under-300-pre-ground/)
-- [Which Portable Espresso Makers Heat Cold Water on Their Own Battery, With No Kettle?](../cremacheck-portable-espresso-self-heating/)
-- [Which Electric Kettles Have No Plastic Touching the Water in 2026?](../countertopcheck-kettles-no-plastic-water/)
+- [Which Electric Milk Frothers Have a Stainless Steel Interior With No Nonstick Coating?](../cremacheck-milk-frothers-stainless-interior/)
+- [Which Electric Percolators Are Sold as Plastic-Free Where the Coffee Runs?](../cremacheck-percolators-no-plastic/)
+- [Which Air Fryer Toaster Ovens Have a Stainless Steel Interior and No Nonstick Coating?](../countertopcheck-air-fryer-ovens-stainless-interior/)
+- [Which Air Fryers Without Nonstick Coating Are Dishwasher Safe?](../countertopcheck-air-fryers-no-nonstick-dishwasher-safe/)
 
 ## License
 

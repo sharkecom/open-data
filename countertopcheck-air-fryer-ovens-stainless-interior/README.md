@@ -2,11 +2,11 @@
 
 Source page: https://countertopcheck.com/comparisons/which-air-fryer-toaster-ovens-have-a-stainless-steel-interior-and-no-nonstick-coating/
 
-Data as shown on https://countertopcheck.com/comparisons/which-air-fryer-toaster-ovens-have-a-stainless-steel-interior-and-no-nonstick-coating/ on 2026-12-15.
+Data as shown on https://countertopcheck.com/comparisons/which-air-fryer-toaster-ovens-have-a-stainless-steel-interior-and-no-nonstick-coating/ on 2026-12-23. First captured 2026-12-15; refreshed 2026-12-23 after the live table changed.
 
 Published by the team behind CountertopCheck (countertopcheck.com). This is our own table, re-published as open data.
 
-9 rows. Files: [data.csv](data.csv), [data.json](data.json).
+12 rows. Files: [data.csv](data.csv), [data.json](data.json).
 
 ## Columns
 
@@ -41,10 +41,10 @@ Pages cited in the sources section of the source page (maker pages, manuals, spe
 
 ## Related tables in this set
 
+- [Which Air Fryers Without Nonstick Coating Are Dishwasher Safe?](../countertopcheck-air-fryers-no-nonstick-dishwasher-safe/)
 - [Which Air Fryers Have an Uncoated Stainless Steel Basket in 2026?](../countertopcheck-air-fryers-uncoated-steel-basket/)
 - [Which Electric Kettles Have No Plastic Touching the Water in 2026?](../countertopcheck-kettles-no-plastic-water/)
-- [Which Air Fryers Without Nonstick Coating Are Dishwasher Safe?](../countertopcheck-air-fryers-no-nonstick-dishwasher-safe/)
-- [Which Rice Cookers Have a Stainless Steel Inner Pot With No Nonstick Coating in 2026?](../countertopcheck-rice-cookers-stainless-pot/)
+- [Best Bean-to-Cup Machine for a Household That Wants Drip and Espresso (2026)](../cremacheck-bean-to-cup-drip-and-espresso/)
 - [Which Drip Coffee Makers Have No Plastic in the Water Path?](../cremacheck-drip-coffee-no-plastic-water-path/)
 
 ## License

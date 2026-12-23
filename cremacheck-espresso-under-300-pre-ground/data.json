@@ -1,9 +1,29 @@
 {
   "title": "Best Espresso Machine Under $300 for Pre-Ground Coffee (No Grinder) in 2026",
   "source_page": "https://cremacheck.com/comparisons/best-espresso-machine-under-300-for-pre-ground-coffee/",
-  "captured": "2026-12-15",
+  "captured": "2026-12-23",
   "license": "CC BY 4.0",
   "publisher_note": "Published by the team behind cremacheck.com",
+  "sources_listed_on_page": [
+    "https://www.delonghi.com/en-us/p/dedica-maestro-plus-dedica-maestro-plus-espresso-machine/EC950M.html",
+    "https://www.delonghi.com/en-us/p/de-longhi-classic-de-longhi-classic-espresso-machine/EM450M.html",
+    "https://www.delonghi.com/en-us/p/stilosa-stilosa-espresso-machine/EC260BK.html",
+    "https://library.delonghigroup.com/assetbank-delonghi/action/directLinkImage?assetId=293037&download=true",
+    "https://www.breville.com/en-us/product/bes450",
+    "https://assets.breville.com/BES450/BES450_USCM_IB_M26_LR.pdf",
+    "https://library.delonghigroup.com/assetbank-delonghi/action/directLinkImage?assetId=222491&download=true",
+    "https://library.delonghigroup.com/assetbank-delonghi/action/directLinkImage?assetId=373359&download=true",
+    "https://library.delonghigroup.com/assetbank-delonghi/action/directLinkImage?assetId=383059&download=true",
+    "https://www.casabrews.com/products/cm5418",
+    "https://cdn.shopify.com/s/files/1/0624/8729/8290/files/CM5418_User_Manual_23db1723-ae82-4ef4-a319-f29f89602268.pdf",
+    "https://cdn.shopify.com/s/files/1/0624/8729/8290/files/CM5418_User_Guide_567f1f80-2782-47f0-bf9b-fa817550de0a.pdf",
+    "https://www.breville.com/en-us/product/bes500",
+    "https://www.gaggia.com/manual-machines/new-classic-e24/",
+    "https://www.gaggia-na.com/collections/espresso-machines",
+    "https://www.gaggia.com/manual-machines/carezza-deluxe/",
+    "https://www.ncausa.org/About-Coffee/How-to-Store-Coffee"
+  ],
+  "first_captured": "2026-12-15",
   "columns": [
     "Machine",
     "Dual-wall basket named by the maker",
@@ -42,7 +62,7 @@
     },
     {
       "Machine": "CASABREWS CM5418 (not ranked)",
-      "Dual-wall basket named by the maker": "Not in what we read",
+      "Dual-wall basket named by the maker": "Pressurized, single and double (Casabrews page)",
       "Single-wall basket": "Not in what we read",
       "ESE pod filter": "No",
       "Maker’s dose": "Not given"
@@ -54,24 +74,5 @@
       "ESE pod filter": "Not in the manual’s parts list",
       "Maker’s dose": "Not given in grams"
     }
-  ],
-  "sources_listed_on_page": [
-    "https://www.delonghi.com/en-us/p/dedica-maestro-plus-dedica-maestro-plus-espresso-machine/EC950M.html",
-    "https://www.delonghi.com/en-us/p/de-longhi-classic-de-longhi-classic-espresso-machine/EM450M.html",
-    "https://www.delonghi.com/en-us/p/stilosa-stilosa-espresso-machine/EC260BK.html",
-    "https://library.delonghigroup.com/assetbank-delonghi/action/directLinkImage?assetId=293037&download=true",
-    "https://www.breville.com/en-us/product/bes450",
-    "https://assets.breville.com/BES450/BES450_USCM_IB_M26_LR.pdf",
-    "https://library.delonghigroup.com/assetbank-delonghi/action/directLinkImage?assetId=222491&download=true",
-    "https://library.delonghigroup.com/assetbank-delonghi/action/directLinkImage?assetId=373359&download=true",
-    "https://library.delonghigroup.com/assetbank-delonghi/action/directLinkImage?assetId=383059&download=true",
-    "https://www.casabrews.com/products/cm5418",
-    "https://cdn.shopify.com/s/files/1/0624/8729/8290/files/CM5418_User_Manual_23db1723-ae82-4ef4-a319-f29f89602268.pdf",
-    "https://cdn.shopify.com/s/files/1/0624/8729/8290/files/CM5418_User_Guide_567f1f80-2782-47f0-bf9b-fa817550de0a.pdf",
-    "https://www.breville.com/en-us/product/bes500",
-    "https://www.gaggia.com/manual-machines/new-classic-e24/",
-    "https://www.gaggia-na.com/collections/espresso-machines",
-    "https://www.gaggia.com/manual-machines/carezza-deluxe/",
-    "https://www.ncausa.org/About-Coffee/How-to-Store-Coffee"
   ]
 }

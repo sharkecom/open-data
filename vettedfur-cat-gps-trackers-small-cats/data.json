@@ -1,0 +1,100 @@
+{
+  "title": "Which Cat GPS Trackers Are Light Enough for a Small Cat Under 8 Pounds? (2026)",
+  "source_page": "https://vettedfur.com/comparisons/which-cat-gps-trackers-are-light-enough-for-a-small-cat-under-8-pounds/",
+  "captured": "2026-12-23",
+  "license": "CC BY 4.0",
+  "publisher_note": "Published by the team behind vettedfur.com",
+  "added": "2026-12-23",
+  "columns": [
+    "Tracker",
+    "Maker weight",
+    "Collar counted?",
+    "Smallest cat the maker names",
+    "Share of a 6 lb cat",
+    "Share of an 8 lb cat",
+    "Verdict"
+  ],
+  "rows": [
+    {
+      "Tracker": "Fi Mini for Cats",
+      "Maker weight": "“16 grams” (“0.56 ounces”)",
+      "Collar counted?": "No, no collar in box",
+      "Smallest cat the maker names": "None (“does not publish a cat weight range”)",
+      "Share of a 6 lb cat": "0.6%",
+      "Share of an 8 lb cat": "0.4%",
+      "Verdict": "Pick 1"
+    },
+    {
+      "Tracker": "Pawfit Lite for Cats",
+      "Maker weight": "“17.6g” (“0.6oz”)",
+      "Collar counted?": "No, collar in box",
+      "Smallest cat the maker names": "“Pets over 2.7kg” (about 6 lb)",
+      "Share of a 6 lb cat": "0.6%",
+      "Share of an 8 lb cat": "0.5%",
+      "Verdict": "Pick 2"
+    },
+    {
+      "Tracker": "Weenect XS for Cats",
+      "Maker weight": "“27g” (“0.95 oz”)",
+      "Collar counted?": "No, collar in box",
+      "Smallest cat the maker names": "“6.6 lbs upwards”",
+      "Share of a 6 lb cat": "1.0%",
+      "Share of an 8 lb cat": "0.7%",
+      "Verdict": "Pick 3"
+    },
+    {
+      "Tracker": "Petcube GPS Tracker",
+      "Maker weight": "“29g”",
+      "Collar counted?": "No, clips to your collar",
+      "Smallest cat the maker names": "None on the pages we read; listed for dogs",
+      "Share of a 6 lb cat": "1.1%",
+      "Share of an 8 lb cat": "0.8%",
+      "Verdict": "Pick 4"
+    },
+    {
+      "Tracker": "Tractive CAT 6 Mini",
+      "Maker weight": "“1.1 oz (incl. collar)”, about 31 g",
+      "Collar counted?": "Yes",
+      "Smallest cat the maker names": "7, 3 or 6.6 lbs (three figures on one page)",
+      "Share of a 6 lb cat": "1.1%",
+      "Share of an 8 lb cat": "0.9%",
+      "Verdict": "Pick 5"
+    },
+    {
+      "Tracker": "Life360 Pet GPS",
+      "Maker weight": "“33.7g (Device + Attachment)”",
+      "Collar counted?": "Attachment, yes",
+      "Smallest cat the maker names": "None on the pages we read; listed for dogs",
+      "Share of a 6 lb cat": "1.2%",
+      "Share of an 8 lb cat": "0.9%",
+      "Verdict": "Fails: over 31 g"
+    },
+    {
+      "Tracker": "Tractive CAT Mini (older)",
+      "Maker weight": "“1.5 oz (incl. collar)”, about 43 g",
+      "Collar counted?": "Yes",
+      "Smallest cat the maker names": "“Cats above 6.6 lbs”",
+      "Share of a 6 lb cat": "1.6%",
+      "Share of an 8 lb cat": "1.2%",
+      "Verdict": "Fails: over 31 g"
+    },
+    {
+      "Tracker": "Cube GPS Tracker",
+      "Maker weight": "“2.3 oz”, about 65 g",
+      "Collar counted?": "No",
+      "Smallest cat the maker names": "None on the pages we read",
+      "Share of a 6 lb cat": "2.4%",
+      "Share of an 8 lb cat": "1.8%",
+      "Verdict": "Fails: over 31 g"
+    },
+    {
+      "Tracker": "PetSafe GPS Cat Tracker",
+      "Maker weight": "Not printed (“lightweight”)",
+      "Collar counted?": "Collar in box",
+      "Smallest cat the maker names": "None; collar fits necks 4 to 12 inches",
+      "Share of a 6 lb cat": "n/a",
+      "Share of an 8 lb cat": "n/a",
+      "Verdict": "Cannot rank"
+    }
+  ]
+}

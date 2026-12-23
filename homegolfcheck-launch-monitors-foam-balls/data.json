@@ -1,0 +1,73 @@
+{
+  "title": "Which Golf Launch Monitors Read Foam or Practice Balls Indoors? (2026)",
+  "source_page": "https://homegolfcheck.com/comparisons/which-golf-launch-monitors-read-foam-or-practice-balls-indoors/",
+  "captured": "2026-12-23",
+  "license": "CC BY 4.0",
+  "publisher_note": "Published by the team behind homegolfcheck.com",
+  "added": "2026-12-23",
+  "columns": [
+    "Model",
+    "What it reads",
+    "Foam or practice ball wording",
+    "No-ball mode",
+    "Ball-to-net for real balls"
+  ],
+  "rows": [
+    {
+      "Model": "PHIGOLF 2 Flex",
+      "What it reads": "“9-axis motion sensor” on a stick or club (Amazon listing)",
+      "Foam or practice ball wording": "“Do I need a real golf ball?” “No ball. No hassle.”",
+      "No-ball mode": "Yes: “Just swing and play”",
+      "Ball-to-net for real balls": "No ball is hit"
+    },
+    {
+      "Model": "Rapsodo MLM2PRO",
+      "What it reads": "“two advanced cameras plus Doppler Radar”",
+      "Foam or practice ball wording": "“will not capture data with foam/plastic balls”",
+      "No-ball mode": "“R-Speed: Non-impact swing speed training platform”",
+      "Ball-to-net for real balls": "FAQ: “8 feet is needed from ball to the net”, within “A little more than 14 total feet”"
+    },
+    {
+      "Model": "Voice Caddie SC200 Plus",
+      "What it reads": "“Sensor Type Doppler Radar”",
+      "Foam or practice ball wording": "“Practice and foam balls are not recommended for use” (Voice Caddie FAQ)",
+      "No-ball mode": "Swing speed “without hitting the ball”",
+      "Ball-to-net for real balls": "Voice Caddie FAQ: 10 ft recommended, “9 feet is the minimum distance if space is an issue”"
+    },
+    {
+      "Model": "Blue Tees Rainmaker",
+      "What it reads": "“Doppler radar”",
+      "Foam or practice ball wording": "Not mentioned on the Blue Tees page, manual or Amazon listing we read",
+      "No-ball mode": "“Swing Speed Mode for measuring clubhead speed without hitting a ball”",
+      "Ball-to-net for real balls": "“at least 10 feet” (page); “10-14 feet of ball flight” (manual)"
+    },
+    {
+      "Model": "PRGR HS 130-A",
+      "What it reads": "“Doppler radar” (Amazon listing)",
+      "Foam or practice ball wording": "Not mentioned on its US seller’s page or Amazon listing we read",
+      "No-ball mode": "“swing-only sessions (no ball required)” (seller)",
+      "Ball-to-net for real balls": "Not given on the seller page or Amazon listing we read"
+    },
+    {
+      "Model": "PHIGOLF PG1",
+      "What it reads": "“9-axis motion sensor” (Amazon listing)",
+      "Foam or practice ball wording": "Not compared here",
+      "No-ball mode": "Its listing names a swing stick; the “No ball” FAQ line is on the 2 Flex page",
+      "Ball-to-net for real balls": "Not applicable to the swing stick"
+    },
+    {
+      "Model": "Garmin Approach R10",
+      "What it reads": "“Measurement technology Radar” (spec tab)",
+      "Foam or practice ball wording": "Foam and limited flight balls “can lead to inconsistent, incorrect, or no metrics”",
+      "No-ball mode": "Spec list: “Swing speed training”; no-ball use not stated on the Garmin pages we read",
+      "Ball-to-net for real balls": "Manual: tee “at least 8 ft. (2.4 m) away from the net”"
+    },
+    {
+      "Model": "Rapsodo MLM (MLM1)",
+      "What it reads": "“radar/camera technology”",
+      "Foam or practice ball wording": "“will not trigger properly if using a wiffle or foam practice ball”",
+      "No-ball mode": "Rapsodo’s MLM page conflicts: it lists “R-Speed - Non-impact golf swing speed training platform*” and says “The MLM1 requires a ball to be hit in order to receive data.”",
+      "Ball-to-net for real balls": "“at least 8ft of ball flight”"
+    }
+  ]
+}

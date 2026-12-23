@@ -1,0 +1,52 @@
+{
+  "title": "Which Binoculars Under $500 Have ED Glass, Not Just 'HD' in the Name, for Birding? (2026)",
+  "source_page": "https://farsightcheck.com/comparisons/which-binoculars-under-500-have-ed-glass-not-just-hd-in-the-name-for-birding/",
+  "captured": "2026-12-23",
+  "license": "CC BY 4.0",
+  "publisher_note": "Published by the team behind farsightcheck.com",
+  "added": "2026-12-23",
+  "columns": [
+    "Listed",
+    "Binocular",
+    "ED wording on the maker page",
+    "Angular field",
+    "Weight"
+  ],
+  "rows": [
+    {
+      "Listed": "1",
+      "Binocular": "Celestron Nature DX ED 8x42",
+      "ED wording on the maker page": "“Extra-Low Dispersion (ED) glass”",
+      "Angular field": "7.5°",
+      "Weight": "24.9 oz (705 g)"
+    },
+    {
+      "Listed": "2",
+      "Binocular": "Athlon Optics Midas UHD 8x42",
+      "ED wording on the maker page": "“Extra-Low Dispersion Glass” (Athlon’s label: UHD glass)",
+      "Angular field": "8.1°",
+      "Weight": "25 oz"
+    },
+    {
+      "Listed": "3",
+      "Binocular": "SVBONY SV202 8x42",
+      "ED wording on the maker page": "“Extra-Low Dispersion ED Glass”",
+      "Angular field": "8.12° (m.svbony.com table); svbony.com says 394ft",
+      "Weight": "679 g (m.svbony.com FAQ)"
+    },
+    {
+      "Listed": "4",
+      "Binocular": "Celestron TrailSeeker ED 8x42",
+      "ED wording on the maker page": "“Extra-Low Dispersion (ED) glass”",
+      "Angular field": "8.1°",
+      "Weight": "23.5 oz (666 g)"
+    },
+    {
+      "Listed": "5",
+      "Binocular": "Celestron Regal ED 8x42",
+      "ED wording on the maker page": "“Extra-Low Dispersion (ED) objective lenses”",
+      "Angular field": "8.0°",
+      "Weight": "27.1 oz (768 g)"
+    }
+  ]
+}

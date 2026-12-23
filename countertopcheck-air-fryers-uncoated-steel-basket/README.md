@@ -49,9 +49,9 @@ Pages cited in the sources section of the source page (maker pages, manuals, spe
 ## Related tables in this set
 
 - [Which Electric Kettles Have No Plastic Touching the Water in 2026?](../countertopcheck-kettles-no-plastic-water/)
-- [Which Air Fryers Without Nonstick Coating Are Dishwasher Safe?](../countertopcheck-air-fryers-no-nonstick-dishwasher-safe/)
-- [Which Air Fryer Toaster Ovens Have a Stainless Steel Interior and No Nonstick Coating?](../countertopcheck-air-fryer-ovens-stainless-interior/)
+- [Which Electric Pressure Cookers Have a Stainless Steel Pot, Not a Nonstick One, in 2026?](../countertopcheck-pressure-cookers-stainless-pot/)
 - [Which Rice Cookers Have a Stainless Steel Inner Pot With No Nonstick Coating in 2026?](../countertopcheck-rice-cookers-stainless-pot/)
+- [Best Bean-to-Cup Machine for a Household That Wants Drip and Espresso (2026)](../cremacheck-bean-to-cup-drip-and-espresso/)
 - [Which Drip Coffee Makers Have No Plastic in the Water Path?](../cremacheck-drip-coffee-no-plastic-water-path/)
 
 ## License

@@ -38,11 +38,11 @@ Pages cited in the sources section of the source page (maker pages, manuals, spe
 
 ## Related tables in this set
 
+- [Best Bean-to-Cup Machine for a Household That Wants Drip and Espresso (2026)](../cremacheck-bean-to-cup-drip-and-espresso/)
 - [Which Drip Coffee Makers Have No Plastic in the Water Path?](../cremacheck-drip-coffee-no-plastic-water-path/)
-- [Which Electric Percolators Are Sold as Plastic-Free Where the Coffee Runs?](../cremacheck-percolators-no-plastic/)
-- [Which Electric Milk Frothers Have a Stainless Steel Interior With No Nonstick Coating?](../cremacheck-milk-frothers-stainless-interior/)
 - [Best Espresso Machine Under $300 for Pre-Ground Coffee (No Grinder) in 2026](../cremacheck-espresso-under-300-pre-ground/)
-- [Which Electric Kettles Have No Plastic Touching the Water in 2026?](../countertopcheck-kettles-no-plastic-water/)
+- [Which Air Fryer Toaster Ovens Have a Stainless Steel Interior and No Nonstick Coating?](../countertopcheck-air-fryer-ovens-stainless-interior/)
+- [Which Air Fryers Without Nonstick Coating Are Dishwasher Safe?](../countertopcheck-air-fryers-no-nonstick-dishwasher-safe/)
 
 ## License
 

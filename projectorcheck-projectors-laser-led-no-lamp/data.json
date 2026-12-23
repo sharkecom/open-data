@@ -1,9 +1,18 @@
 {
   "title": "Which Projectors Use a Laser or LED Light Source With No Lamp to Replace?",
   "source_page": "https://projectorcheck.com/comparisons/which-projectors-use-a-laser-or-led-light-source-with-no-lamp-to-replace/",
-  "captured": "2026-12-15",
+  "captured": "2026-12-23",
   "license": "CC BY 4.0",
   "publisher_note": "Published by the team behind projectorcheck.com",
+  "sources_listed_on_page": [
+    "https://files.support.epson.com/docid/cpd6/cpd62284.pdf",
+    "https://www.benq.com/en-us/projector/home-projectors/th575/spec.html",
+    "https://esupportdownload.benq.com/esupport/PROJECTOR/UserManual/TH575/TH575_UM_EN_220830165100.pdf",
+    "https://files.support.epson.com/docid/cpd6/cpd64708.pdf",
+    "https://esupportdownload.benq.com/esupport/PROJECTOR/UserManual/GS50/GS50_UM_EN_230508181202.pdf",
+    "https://us.xgimi.com/products/halo-plus-gtv"
+  ],
+  "first_captured": "2026-12-15",
   "columns": [
     "Rank",
     "Projector",
@@ -21,31 +30,31 @@
     },
     {
       "Rank": "2 (tie)",
-      "Projector": "Epson EpiqVision Mini EF21",
-      "Light source, maker’s wording": "Laser Diode",
-      "Rated life, maker’s wording and condition": "Up to about 20,000 hours (normal/quiet mode), to half brightness",
-      "Brightness, maker’s standard": "1,000 lumens white (ISO Rated)"
-    },
-    {
-      "Rank": "2 (tie)",
-      "Projector": "BenQ GS50",
-      "Light source, maker’s wording": "LED",
-      "Rated life, maker’s wording and condition": "20,000 hrs Normal, 30,000 hrs ECO",
-      "Brightness, maker’s standard": "500 ANSI lumens"
-    },
-    {
-      "Rank": "4 (tie)",
       "Projector": "XGIMI MoGo 4",
       "Light source, maker’s wording": "LED",
       "Rated life, maker’s wording and condition": "No figure on XGIMI’s product and support pages; Amazon listing shows 25,000 hours (read Dec 10)",
       "Brightness, maker’s standard": "450 ISO lumens"
     },
     {
-      "Rank": "4 (tie)",
+      "Rank": "2 (tie)",
       "Projector": "XGIMI Elfin Flip Plus",
       "Light source, maker’s wording": "LED",
       "Rated life, maker’s wording and condition": "No figure found on XGIMI’s product and support pages (read Dec 10)",
       "Brightness, maker’s standard": "500 ISO lumens"
+    },
+    {
+      "Rank": "Not ranked: discontinued",
+      "Projector": "Epson EpiqVision Mini EF21",
+      "Light source, maker’s wording": "Laser Diode",
+      "Rated life, maker’s wording and condition": "Up to about 20,000 hours (normal/quiet mode), to half brightness",
+      "Brightness, maker’s standard": "1,000 lumens white (ISO Rated)"
+    },
+    {
+      "Rank": "Not ranked",
+      "Projector": "BenQ GS50",
+      "Light source, maker’s wording": "LED",
+      "Rated life, maker’s wording and condition": "20,000 hrs Normal, 30,000 hrs ECO",
+      "Brightness, maker’s standard": "500 ANSI lumens"
     },
     {
       "Rank": "Not ranked",
@@ -68,13 +77,5 @@
       "Rated life, maker’s wording and condition": "6000 hrs Normal, up to 15000 hrs LampSave",
       "Brightness, maker’s standard": "3800 ANSI lumens"
     }
-  ],
-  "sources_listed_on_page": [
-    "https://files.support.epson.com/docid/cpd6/cpd62284.pdf",
-    "https://www.benq.com/en-us/projector/home-projectors/th575/spec.html",
-    "https://esupportdownload.benq.com/esupport/PROJECTOR/UserManual/TH575/TH575_UM_EN_220830165100.pdf",
-    "https://files.support.epson.com/docid/cpd6/cpd64708.pdf",
-    "https://esupportdownload.benq.com/esupport/PROJECTOR/UserManual/GS50/GS50_UM_EN_230508181202.pdf",
-    "https://us.xgimi.com/products/halo-plus-gtv"
   ]
 }

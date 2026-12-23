@@ -1,9 +1,15 @@
 {
   "title": "Which Electric Percolators Are Sold as Plastic-Free Where the Coffee Runs?",
   "source_page": "https://cremacheck.com/comparisons/which-electric-coffee-percolators-have-no-plastic-touching-the-hot-water/",
-  "captured": "2026-12-15",
+  "captured": "2026-12-23",
   "license": "CC BY 4.0",
   "publisher_note": "Published by the team behind cremacheck.com",
+  "sources_listed_on_page": [
+    "https://images.thdstatic.com/catalog/pdfImages/4b/4b349dda-43c8-46c3-8bc1-744799461628.pdf",
+    "https://www.gopresto.com/product/knob-bottom-for-the-stainless-steel-coffee-maker-37340",
+    "https://www.fda.gov/food/food-packaging-other-substances-come-contact-food-information-consumers/bisphenol-bpa-use-food-contact-application"
+  ],
+  "first_captured": "2026-12-15",
   "columns": [
     "Rank",
     "Percolator",
@@ -16,15 +22,6 @@
   "rows": [
     {
       "Rank": "1",
-      "Percolator": "APOXCON 8-Cup (1200ml)",
-      "Knob": "Glass, spare included",
-      "Pot interior": "Stainless steel",
-      "Basket and perk tube": "Stainless steel (“never touches anything but stainless steel”)",
-      "Plastic named, or no claim": "None named",
-      "Size": "1200ml, 4-8 cups"
-    },
-    {
-      "Rank": "2",
       "Percolator": "Emberio 6-Cup (steel; also sold in matte gray)",
       "Knob": "Not named in the title or bullets; the listing says “no plastic filter tubes, seals, or lids”",
       "Pot interior": "“glass pot”",
@@ -33,13 +30,22 @@
       "Size": "6 cups"
     },
     {
-      "Rank": "3",
+      "Rank": "2",
       "Percolator": "APOXCON 4-Cup (900ml) (silver; also sold in cream, black and copper)",
       "Knob": "Lid handle: no material in the title or bullets",
       "Pot interior": "Made with “food-grade 304 stainless steel”",
       "Basket and perk tube": "“stainless steel filter basket”",
       "Plastic named, or no claim": "None in the title or bullets",
       "Size": "900ml, up to 4 cups"
+    },
+    {
+      "Rank": "Not available",
+      "Percolator": "APOXCON 8-Cup (1200ml)",
+      "Knob": "Glass, spare included",
+      "Pot interior": "Stainless steel",
+      "Basket and perk tube": "Stainless steel (“never touches anything but stainless steel”)",
+      "Plastic named, or no claim": "None named",
+      "Size": "1200ml, 4-8 cups"
     },
     {
       "Rank": "Not available",
@@ -104,10 +110,5 @@
       "Plastic named, or no claim": "Knob material not given",
       "Size": "12 cups"
     }
-  ],
-  "sources_listed_on_page": [
-    "https://images.thdstatic.com/catalog/pdfImages/4b/4b349dda-43c8-46c3-8bc1-744799461628.pdf",
-    "https://www.gopresto.com/product/knob-bottom-for-the-stainless-steel-coffee-maker-37340",
-    "https://www.fda.gov/food/food-packaging-other-substances-come-contact-food-information-consumers/bisphenol-bpa-use-food-contact-application"
   ]
 }

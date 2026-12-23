@@ -52,9 +52,10 @@ Pages cited in the sources section of the source page (maker pages, manuals, spe
 
 ## Related tables in this set
 
+- [Which Golf Launch Monitors Read Foam or Practice Balls Indoors? (2026)](../homegolfcheck-launch-monitors-foam-balls/)
+- [Which Projectors Use a Laser or LED Light Source With No Lamp to Replace?](../projectorcheck-projectors-laser-led-no-lamp/)
 - [Which Portable Power Stations Use LiFePO4 Cells Instead of NMC in 2026?](../startupwatts-power-stations-lifepo4/)
 - [Which Jump Starters Are Rated to Start a Diesel Truck Engine in 2026?](../worksonmycar-jump-starters-diesel-rated/)
-- [Which Projectors Use a Laser or LED Light Source With No Lamp to Replace?](../projectorcheck-projectors-laser-led-no-lamp/)
 - [Which 10x42 Binoculars Have 18 mm or More Eye Relief for Eyeglass Wearers?](../farsightcheck-binoculars-10x42-eye-relief/)
 
 ## License
