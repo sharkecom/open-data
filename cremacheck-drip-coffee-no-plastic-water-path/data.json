@@ -1,9 +1,28 @@
 {
   "title": "Which Drip Coffee Makers Have No Plastic in the Water Path?",
   "source_page": "https://cremacheck.com/comparisons/which-drip-coffee-makers-have-no-plastic-in-the-water-path/",
-  "captured": "2026-12-15",
+  "captured": "2026-12-30",
   "license": "CC BY 4.0",
   "publisher_note": "Published by the team behind cremacheck.com",
+  "sources_listed_on_page": [
+    "https://simplygoodcoffee.com/products/the-brewer-plastic-free-2ndgen",
+    "https://simplygoodcoffee.com/pages/faqs",
+    "https://simplygoodcoffee.com/pages/warranty",
+    "https://cdn.shopify.com/s/files/1/0572/7122/2365/files/SGC_Manual_Combined_EN_ES_FR.pdf",
+    "https://ratiocoffee.com/products/ratio-eight-series-2-coffee-maker",
+    "https://ratiocoffee.com/pages/faqs",
+    "https://ratiocoffee.com/products/ratio-six-coffee-machine-series-2",
+    "https://chemexcoffeemaker.com/pages/ottomatic-resources-page",
+    "https://us.moccamaster.com/products/kbgv",
+    "https://support.moccamaster.com/hc/en-us/articles/1500009420682-Why-are-plastics-used-in-Moccamaster-brewers",
+    "https://cdn.shopify.com/s/files/1/0568/6132/7532/files/The_8-Cup_Brewer_-_Sell_Sheet_36181250-664c-4a85-aeac-fb8e20a42f21.pdf",
+    "https://fellowproducts.com/products/aiden-precision-coffee-maker",
+    "https://cookwithwillow.com/products/willow-pour-over-coffee-maker",
+    "https://brooklynsteelco.com/products/brooklyn-steel-co-precisionpour",
+    "https://brooklynsteelco.com/pages/warranty",
+    "https://www.fda.gov/food/food-packaging-other-substances-come-contact-food-information-consumers/bisphenol-bpa-use-food-contact-application"
+  ],
+  "first_captured": "2026-12-15",
   "columns": [
     "Rank",
     "Brewer",
@@ -33,6 +52,15 @@
       "Plastic, silicone or aluminum named": "Tritan tank, aluminum; Ratio’s general FAQ also names silicone and one polysulfone part (may be the earlier Eight)"
     },
     {
+      "Rank": "3",
+      "Brewer": "APOXCON Auto Pour Over",
+      "Water tank": "Glass, 1 L",
+      "Heater and water lines": "Not named on the listing",
+      "Showerhead and basket": "Stainless basket; dispensing head not named",
+      "Carafe": "Borosilicate glass, silicone sleeve",
+      "Plastic, silicone or aluminum named": "Listing says “mainly” steel and glass"
+    },
+    {
       "Rank": "Not ranked",
       "Brewer": "Chemex Ottomatic",
       "Water tank": "Styrenic acrylic",
@@ -59,23 +87,5 @@
       "Carafe": "Thermal, plastic lid (FAQ)",
       "Plastic, silicone or aluminum named": "Plastic tank, basket, lid; aluminum; silicone"
     }
-  ],
-  "sources_listed_on_page": [
-    "https://simplygoodcoffee.com/products/the-brewer-plastic-free-2ndgen",
-    "https://simplygoodcoffee.com/pages/faqs",
-    "https://simplygoodcoffee.com/pages/warranty",
-    "https://cdn.shopify.com/s/files/1/0572/7122/2365/files/SGC_Manual_Combined_EN_ES_FR.pdf",
-    "https://ratiocoffee.com/products/ratio-eight-series-2-coffee-maker",
-    "https://ratiocoffee.com/pages/faqs",
-    "https://ratiocoffee.com/products/ratio-six-coffee-machine-series-2",
-    "https://chemexcoffeemaker.com/pages/ottomatic-resources-page",
-    "https://us.moccamaster.com/products/kbgv",
-    "https://support.moccamaster.com/hc/en-us/articles/1500009420682-Why-are-plastics-used-in-Moccamaster-brewers",
-    "https://cdn.shopify.com/s/files/1/0568/6132/7532/files/The_8-Cup_Brewer_-_Sell_Sheet_36181250-664c-4a85-aeac-fb8e20a42f21.pdf",
-    "https://fellowproducts.com/products/aiden-precision-coffee-maker",
-    "https://cookwithwillow.com/products/willow-pour-over-coffee-maker",
-    "https://brooklynsteelco.com/products/brooklyn-steel-co-precisionpour",
-    "https://brooklynsteelco.com/pages/warranty",
-    "https://www.fda.gov/food/food-packaging-other-substances-come-contact-food-information-consumers/bisphenol-bpa-use-food-contact-application"
   ]
 }

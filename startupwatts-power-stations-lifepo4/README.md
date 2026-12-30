@@ -2,7 +2,7 @@
 
 Source page: https://startupwatts.com/comparisons/which-portable-power-stations-use-lifepo4-cells-instead-of-nmc/
 
-Data as shown on https://startupwatts.com/comparisons/which-portable-power-stations-use-lifepo4-cells-instead-of-nmc/ on 2026-12-15.
+Data as shown on https://startupwatts.com/comparisons/which-portable-power-stations-use-lifepo4-cells-instead-of-nmc/ on 2026-12-30. First captured 2026-12-15; refreshed 2026-12-30 after the live table changed.
 
 Published by the team behind StartupWatts (startupwatts.com). This is our own table, re-published as open data.
 

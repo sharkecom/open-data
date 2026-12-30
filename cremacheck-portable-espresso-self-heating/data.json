@@ -1,9 +1,20 @@
 {
   "title": "Which Portable Espresso Makers Heat Cold Water on Their Own Battery, With No Kettle?",
   "source_page": "https://cremacheck.com/comparisons/which-portable-espresso-makers-heat-cold-water-on-their-own-battery-with-no-kettle/",
-  "captured": "2026-12-15",
+  "captured": "2026-12-30",
   "license": "CC BY 4.0",
   "publisher_note": "Published by the team behind cremacheck.com",
+  "sources_listed_on_page": [
+    "https://outin.com/products/nano-2-portable-espresso-machine",
+    "https://fanttik.com/products/fanttik-cafein-11-portable-coffee-machine",
+    "https://outin.com/products/mino-portable-electric-espresso-machine",
+    "https://www.wacaco.com/products/pixapresso",
+    "https://outin.com/products/nano-portable-espresso-machine-space-grey",
+    "https://www.wacaco.com/products/minipresso-gr",
+    "https://www.wacaco.com/products/picopresso",
+    "https://www.tsa.gov/travel/security-screening/whatcanibring/items/lithium-batteries-100-watt-hours-or-less-device"
+  ],
+  "first_captured": "2026-12-15",
   "columns": [
     "Rank",
     "Maker",
@@ -49,10 +60,10 @@
     },
     {
       "Rank": "Not ranked",
-      "Maker": "Electactic portable",
-      "Cups per charge, room-temp or cold water": "Listing gives both 4-6 and more than 6",
-      "With hot water": "200",
-      "Heat time (maker’s condition)": "180 s in one line, 160 s in another"
+      "Maker": "SEIGA portable",
+      "Cups per charge, room-temp or cold water": "3 to 5 heated brews at 50 mL, per the listing",
+      "With hot water": "Up to 300 “cold extractions” with heating off",
+      "Heat time (maker’s condition)": "Not stated in the Amazon listing’s bullets, description or product details (read Dec 24)"
     },
     {
       "Rank": "Needs a kettle",
@@ -61,15 +72,5 @@
       "With hot water": "Fill with hot water",
       "Heat time (maker’s condition)": "Does not heat"
     }
-  ],
-  "sources_listed_on_page": [
-    "https://outin.com/products/nano-2-portable-espresso-machine",
-    "https://fanttik.com/products/fanttik-cafein-11-portable-coffee-machine",
-    "https://outin.com/products/mino-portable-electric-espresso-machine",
-    "https://www.wacaco.com/products/pixapresso",
-    "https://outin.com/products/nano-portable-espresso-machine-space-grey",
-    "https://www.wacaco.com/products/minipresso-gr",
-    "https://www.wacaco.com/products/picopresso",
-    "https://www.tsa.gov/travel/security-screening/whatcanibring/items/lithium-batteries-100-watt-hours-or-less-device"
   ]
 }

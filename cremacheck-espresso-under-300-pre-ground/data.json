@@ -1,7 +1,7 @@
 {
   "title": "Best Espresso Machine Under $300 for Pre-Ground Coffee (No Grinder) in 2026",
   "source_page": "https://cremacheck.com/comparisons/best-espresso-machine-under-300-for-pre-ground-coffee/",
-  "captured": "2026-12-23",
+  "captured": "2026-12-30",
   "license": "CC BY 4.0",
   "publisher_note": "Published by the team behind cremacheck.com",
   "sources_listed_on_page": [
@@ -40,6 +40,13 @@
       "Maker’s dose": "8-11 g (1 cup), 16-19 g (2 cup)"
     },
     {
+      "Machine": "De’Longhi Dedica Maestro Plus EC950M",
+      "Dual-wall basket named by the maker": "Yes, 1-cup and 2-cup, labeled for pre-ground",
+      "Single-wall basket": "Yes, 1-cup and 2-cup",
+      "ESE pod filter": "Not in the manual’s parts list",
+      "Maker’s dose": "None in the manual or page we read"
+    },
+    {
       "Machine": "De’Longhi Classic Signature EM450 (not ranked: later ship date on Amazon)",
       "Dual-wall basket named by the maker": "Yes, 1-cup and 2-cup (De’Longhi spec: “Double wall 1 & 2 cups”)",
       "Single-wall basket": "Not in what we read",
@@ -66,13 +73,6 @@
       "Single-wall basket": "Not in what we read",
       "ESE pod filter": "No",
       "Maker’s dose": "Not given"
-    },
-    {
-      "Machine": "De’Longhi Dedica Maestro Plus EC950M (over $300, not ranked)",
-      "Dual-wall basket named by the maker": "Yes, 1-cup and 2-cup, labeled for pre-ground",
-      "Single-wall basket": "Yes, 1-cup and 2-cup",
-      "ESE pod filter": "Not in the manual’s parts list",
-      "Maker’s dose": "Not given in grams"
     }
   ]
 }

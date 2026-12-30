@@ -1,7 +1,7 @@
 {
   "title": "Which Electric Percolators Are Sold as Plastic-Free Where the Coffee Runs?",
   "source_page": "https://cremacheck.com/comparisons/which-electric-coffee-percolators-have-no-plastic-touching-the-hot-water/",
-  "captured": "2026-12-23",
+  "captured": "2026-12-30",
   "license": "CC BY 4.0",
   "publisher_note": "Published by the team behind cremacheck.com",
   "sources_listed_on_page": [
@@ -22,7 +22,7 @@
   "rows": [
     {
       "Rank": "1",
-      "Percolator": "Emberio 6-Cup (steel; also sold in matte gray)",
+      "Percolator": "Emberio 6-Cup (matte gray; also sold in brushed steel)",
       "Knob": "Not named in the title or bullets; the listing says “no plastic filter tubes, seals, or lids”",
       "Pot interior": "“glass pot”",
       "Basket and perk tube": "“reusable steel filter”",
@@ -31,12 +31,30 @@
     },
     {
       "Rank": "2",
+      "Percolator": "COLETTI Bozeman 9-Cup",
+      "Knob": "Glass viewing knob on the lid",
+      "Pot interior": "18/8 stainless steel pot body",
+      "Basket and perk tube": "Stainless steel basket and stem",
+      "Plastic named, or no claim": "Maker’s page: no aluminum or plastic in the internal components that contact the coffee; no material named for the handle, outer lid, spout or seals",
+      "Size": "9 cups (45 oz)"
+    },
+    {
+      "Rank": "3",
       "Percolator": "APOXCON 4-Cup (900ml) (silver; also sold in cream, black and copper)",
       "Knob": "Lid handle: no material in the title or bullets",
       "Pot interior": "Made with “food-grade 304 stainless steel”",
       "Basket and perk tube": "“stainless steel filter basket”",
       "Plastic named, or no claim": "None in the title or bullets",
       "Size": "900ml, up to 4 cups"
+    },
+    {
+      "Rank": "4",
+      "Percolator": "APOXCON 12-Cup (1.8L)",
+      "Knob": "Tempered borosilicate glass, spare included",
+      "Pot interior": "Stainless steel",
+      "Basket and perk tube": "Stainless steel filter basket",
+      "Plastic named, or no claim": "None named",
+      "Size": "1.8L, 6-12 cups"
     },
     {
       "Rank": "Not available",
@@ -46,15 +64,6 @@
       "Basket and perk tube": "Stainless steel (“never touches anything but stainless steel”)",
       "Plastic named, or no claim": "None named",
       "Size": "1200ml, 4-8 cups"
-    },
-    {
-      "Rank": "Not available",
-      "Percolator": "APOXCON 12-Cup (1.8L)",
-      "Knob": "Tempered borosilicate glass, spare included",
-      "Pot interior": "Stainless steel",
-      "Basket and perk tube": "Stainless steel filter basket",
-      "Plastic named, or no claim": "None named",
-      "Size": "1.8L, 6-12 cups"
     },
     {
       "Rank": "Not available",

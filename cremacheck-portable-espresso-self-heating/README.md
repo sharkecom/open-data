@@ -2,7 +2,7 @@
 
 Source page: https://cremacheck.com/comparisons/which-portable-espresso-makers-heat-cold-water-on-their-own-battery-with-no-kettle/
 
-Data as shown on https://cremacheck.com/comparisons/which-portable-espresso-makers-heat-cold-water-on-their-own-battery-with-no-kettle/ on 2026-12-15.
+Data as shown on https://cremacheck.com/comparisons/which-portable-espresso-makers-heat-cold-water-on-their-own-battery-with-no-kettle/ on 2026-12-30. First captured 2026-12-15; refreshed 2026-12-30 after the live table changed.
 
 Published by the team behind CremaCheck (cremacheck.com). This is our own table, re-published as open data.
 

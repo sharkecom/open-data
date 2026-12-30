@@ -2,7 +2,7 @@
 
 Source page: https://cremacheck.com/comparisons/best-espresso-machine-under-300-for-pre-ground-coffee/
 
-Data as shown on https://cremacheck.com/comparisons/best-espresso-machine-under-300-for-pre-ground-coffee/ on 2026-12-23. First captured 2026-12-15; refreshed 2026-12-23 after the live table changed.
+Data as shown on https://cremacheck.com/comparisons/best-espresso-machine-under-300-for-pre-ground-coffee/ on 2026-12-30. First captured 2026-12-15; refreshed 2026-12-30 after the live table changed.
 
 Published by the team behind CremaCheck (cremacheck.com). This is our own table, re-published as open data.
 

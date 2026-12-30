@@ -1,9 +1,16 @@
 {
   "title": "Which Electric Kettles Have No Plastic Touching the Water in 2026?",
   "source_page": "https://countertopcheck.com/comparisons/which-electric-kettles-have-no-plastic-touching-the-water/",
-  "captured": "2026-12-15",
+  "captured": "2026-12-30",
   "license": "CC BY 4.0",
   "publisher_note": "Published by the team behind countertopcheck.com",
+  "sources_listed_on_page": [
+    "https://attachments.gorgias.help/eynJd7OqRn869ERo/hc/q0jJY2D4qO2eBWMO/2026060514-9be13300-9589-458a-b4c9-0d3e7e13a2da-ket-100.pdf",
+    "https://www.cuisinart.ca/on/demandware.static/-/Sites-master-ca/en_CA/v1769940257134//Instruction%20Booklet/CK10-BKC.pdf",
+    "https://fellowproducts.com/products/clyde-electric-kettle",
+    "https://www.fda.gov/food/food-packaging-other-substances-come-contact-food-information-consumers/bisphenol-bpa"
+  ],
+  "first_captured": "2026-12-15",
   "columns": [
     "Kettle",
     "Body",
@@ -12,7 +19,7 @@
   ],
   "rows": [
     {
-      "Kettle": "Viante Alba (KET-100)",
+      "Kettle": "Viante Alba, blue (KET-100MB)",
       "Body": "Glass + steel",
       "Maker’s water-contact words": "“No plastic lid liner. No plastic spout.”",
       "Size": "1.5L"
@@ -71,11 +78,5 @@
       "Maker’s water-contact words": "“BPA-free stainless steel body”",
       "Size": "1.7L"
     }
-  ],
-  "sources_listed_on_page": [
-    "https://attachments.gorgias.help/eynJd7OqRn869ERo/hc/q0jJY2D4qO2eBWMO/2026060514-9be13300-9589-458a-b4c9-0d3e7e13a2da-ket-100.pdf",
-    "https://www.cuisinart.ca/on/demandware.static/-/Sites-master-ca/en_CA/v1769940257134//Instruction%20Booklet/CK10-BKC.pdf",
-    "https://fellowproducts.com/products/clyde-electric-kettle",
-    "https://www.fda.gov/food/food-packaging-other-substances-come-contact-food-information-consumers/bisphenol-bpa"
   ]
 }

@@ -2,7 +2,7 @@
 
 Source page: https://countertopcheck.com/comparisons/which-electric-pressure-cookers-have-a-stainless-steel-inner-pot-and-no-nonstick-coating/
 
-Data as shown on https://countertopcheck.com/comparisons/which-electric-pressure-cookers-have-a-stainless-steel-inner-pot-and-no-nonstick-coating/ on 2026-12-23.
+Data as shown on https://countertopcheck.com/comparisons/which-electric-pressure-cookers-have-a-stainless-steel-inner-pot-and-no-nonstick-coating/ on 2026-12-30. First captured 2026-12-23; refreshed 2026-12-30 after the live table changed.
 
 Published by the team behind CountertopCheck (countertopcheck.com). This is our own table, re-published as open data.
 

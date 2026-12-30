@@ -1,10 +1,11 @@
 {
   "title": "Which Electric Pressure Cookers Have a Stainless Steel Pot, Not a Nonstick One, in 2026?",
   "source_page": "https://countertopcheck.com/comparisons/which-electric-pressure-cookers-have-a-stainless-steel-inner-pot-and-no-nonstick-coating/",
-  "captured": "2026-12-23",
+  "captured": "2026-12-30",
   "license": "CC BY 4.0",
   "publisher_note": "Published by the team behind countertopcheck.com",
   "added": "2026-12-23",
+  "first_captured": "2026-12-23",
   "columns": [
     "Model",
     "Pot, maker’s words",
@@ -15,12 +16,12 @@
   ],
   "rows": [
     {
-      "Model": "Instant Pot RIO 6QT",
-      "Pot, maker’s words": "“Stainless steel (18/8) pot with a tri-ply bottom”",
+      "Model": "Instant Pot Pro 8QT",
+      "Pot, maker’s words": "“Stainless Steel Cooking Pot” (manual)",
       "Coating named on the pot": "None found",
-      "Steel grade": "18/8",
-      "Steel rack or trivet": "Steam rack (manual)",
-      "Size, power": "6 qt, 1000 W"
+      "Steel grade": "Not found",
+      "Steel rack or trivet": "Stainless-steel steamer (page)",
+      "Size, power": "8 qt, 1400 W"
     },
     {
       "Model": "Instant Pot Duo 6QT",
@@ -33,7 +34,7 @@
     {
       "Model": "Zavor LUX Edge 6 Qt",
       "Pot, maker’s words": "“stainless-steel removable cooking pot”",
-      "Coating named on the pot": "None found; “PFOA and PTFE free”",
+      "Coating named on the pot": "None found",
       "Steel grade": "Not found",
       "Steel rack or trivet": "Cooking rack (manual)",
       "Size, power": "6 qt, 1000 W"
@@ -55,12 +56,12 @@
       "Size, power": "6 qt, 1200 W"
     },
     {
-      "Model": "Chefman RJ40-6-V3",
-      "Pot, maker’s words": "“Stainless-steel inner pot”",
+      "Model": "Instant Pot Duo Plus 8QT",
+      "Pot, maker’s words": "“Stainless steel (18/8) pot with a tri-ply bottom”",
       "Coating named on the pot": "None found",
-      "Steel grade": "Not found",
-      "Steel rack or trivet": "Not in the parts list",
-      "Size, power": "6 qt, 1000 W"
+      "Steel grade": "18/8",
+      "Steel rack or trivet": "Steam rack (manual)",
+      "Size, power": "8 qt, 1200 W"
     },
     {
       "Model": "Ninja HyperHeat PC201",

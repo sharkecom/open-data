@@ -2,11 +2,11 @@
 
 Source page: https://cremacheck.com/comparisons/which-drip-coffee-makers-have-no-plastic-in-the-water-path/
 
-Data as shown on https://cremacheck.com/comparisons/which-drip-coffee-makers-have-no-plastic-in-the-water-path/ on 2026-12-15.
+Data as shown on https://cremacheck.com/comparisons/which-drip-coffee-makers-have-no-plastic-in-the-water-path/ on 2026-12-30. First captured 2026-12-15; refreshed 2026-12-30 after the live table changed.
 
 Published by the team behind CremaCheck (cremacheck.com). This is our own table, re-published as open data.
 
-5 rows. Files: [data.csv](data.csv), [data.json](data.json).
+6 rows. Files: [data.csv](data.csv), [data.json](data.json).
 
 ## Columns
 

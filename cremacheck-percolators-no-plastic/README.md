@@ -2,11 +2,11 @@
 
 Source page: https://cremacheck.com/comparisons/which-electric-coffee-percolators-have-no-plastic-touching-the-hot-water/
 
-Data as shown on https://cremacheck.com/comparisons/which-electric-coffee-percolators-have-no-plastic-touching-the-hot-water/ on 2026-12-23. First captured 2026-12-15; refreshed 2026-12-23 after the live table changed.
+Data as shown on https://cremacheck.com/comparisons/which-electric-coffee-percolators-have-no-plastic-touching-the-hot-water/ on 2026-12-30. First captured 2026-12-15; refreshed 2026-12-30 after the live table changed.
 
 Published by the team behind CremaCheck (cremacheck.com). This is our own table, re-published as open data.
 
-10 rows. Files: [data.csv](data.csv), [data.json](data.json).
+11 rows. Files: [data.csv](data.csv), [data.json](data.json).
 
 ## Columns
 
